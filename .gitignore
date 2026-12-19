@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.local
+*.log
+.env
+*.swp
+cad/upstream/
